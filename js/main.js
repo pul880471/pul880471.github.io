@@ -486,18 +486,20 @@ function initTerminal() {
   const commands = {
     help: () => `
 <div style="color:var(--cyan)">Available Commands in TKJ CLI:</div>
-  <span style="color:var(--green)">whoami</span>      - Display Pul's profile, school & Arch Linux status
-  <span style="color:var(--green)">fastfetch</span>   - Output Arch Linux system specs & ASCII art (or neofetch)
+  <span style="color:var(--green)">whoami</span>      - Display Pul's profile, school &amp; Arch Linux status
+  <span style="color:var(--green)">fastfetch</span>   - Output Arch Linux system specs &amp; ASCII art (or neofetch)
   <span style="color:var(--green)">skills</span>      - Show exact technical skills breakdown
-  <span style="color:var(--green)">cabling</span>     - Show RJ-45 T568A & T568B color codes
-  <span style="color:var(--green)">projects</span>    - List Arch, Mikrotik & hardware engineering projects
-  <span style="color:var(--green)">rigs</span>        - List hardware workstations (laptop & PC builds)
-  <span style="color:var(--green)">hobbies</span>     - Android modding, Galaxy A54 ecosystem, Shogun & 9V lab
-  <span style="color:var(--green)">bored</span>       - What Pul does when bored (9V battery tinkering & YouTube)
+  <span style="color:var(--green)">cabling</span>     - Show RJ-45 T568A &amp; T568B color codes
+  <span style="color:var(--green)">projects</span>    - List Arch, Mikrotik &amp; hardware engineering projects
+  <span style="color:var(--green)">rigs</span>        - List hardware workstations (laptop, PC, S25+ &amp; RN8P lab)
+  <span style="color:var(--green)">devuan</span>      - Show native Devuan 5 boot on RN8P &amp; Poco F1 mainline bringup
+  <span style="color:var(--green)">mainline</span>    - Alias for devuan &amp; kernel bringup diagnostics
+  <span style="color:var(--green)">hobbies</span>     - Android modding, Galaxy A54 ecosystem, Shogun &amp; 9V lab
+  <span style="color:var(--green)">bored</span>       - What Pul does when bored (9V battery tinkering &amp; YouTube)
   <span style="color:var(--green)">fastboot</span>    - Run Android fastboot / EDL diagnostics
   <span style="color:var(--green)">ping [ip]</span>   - Simulate ICMP ping to a remote host
   <span style="color:var(--green)">ipconfig</span>    - View simulated network interface config
-  <span style="color:var(--green)">contact</span>     - View Telegram, Instagram & TikTok channels
+  <span style="color:var(--green)">contact</span>     - View Telegram, Instagram &amp; TikTok channels
   <span style="color:var(--green)">clear</span>       - Clear the terminal console
   <span style="color:var(--green)">matrix</span>      - Run cyber data stream animation
   <span style="color:var(--green)">exit</span>        - Close terminal
@@ -523,23 +525,25 @@ function initTerminal() {
   Location : Makassar, Indonesia [WITA]
   Current  : Lenovo ThinkPad T14 Gen 1 (Bought April 2026, Active Oct 2026)
   Legacy   : 2.5 Years pure Arch Linux daily driver on ASUS P1411CJP
-  Fortes   : Hardware Assembly (100%), Linux & Bash (100%), BIOS (100%), Mikrotik (89%)
-  Hobbies  : Android Custom ROMs (Redmi Note 8), A54 5G, Vintage Moto (Shogun Kebo)
-  Downtime : 9V battery & gadget tinkering, or watching YouTube till sleep
+  ARM64 Lab: Native Devuan Linux 5 on RN8P (Zero VM/PRoot) &amp; Poco F1 Mainline Bringup
+  Fortes   : Hardware Assembly (100%), Linux &amp; Bash (100%), BIOS (100%), Mikrotik (89%)
+  Mobile   : Samsung Galaxy A54 5G (Current) &bull; Future Target: Galaxy S25 Plus
+  Hobbies  : ARM64 Native Linux, Android Modding (Redmi Note 8), Moto (Shogun Kebo)
+  Downtime : 9V battery &amp; gadget tinkering, or watching YouTube till sleep
   Telegram : @FastbootIsMissingYouNeedEDL
 `,
     skills: () => `
 <div style="color:var(--cyan)">[TECHNICAL SKILL MATRIX - PUL]</div>
-  [HARDWARE & SYSTEMS]
-  - PC Assembly & Diagnostics          : 100% (Mastery)
-  - Linux Server & Bash Scripting      : 100% (2.5 Yrs Pure Arch on ASUS P1411CJP)
-  - BIOS & Dual-Boot Deployment        : 100% (UEFI / GPT / Bootloaders)
-  - Cable Crimping & Testing (RJ-45)   : 95%
-  [NETWORKING & PROTOCOLS]
+  [HARDWARE &amp; SYSTEMS]
+  - PC Assembly &amp; Diagnostics          : 100% (Mastery)
+  - Linux Server &amp; Bash Scripting      : 100% (2.5 Yrs Pure Arch on ASUS P1411CJP)
+  - BIOS &amp; Dual-Boot Deployment        : 100% (UEFI / GPT / Bootloaders)
+  - Cable Crimping &amp; Testing (RJ-45)   : 95%
+  [NETWORKING &amp; PROTOCOLS]
   - Mikrotik RouterOS (NAT/Queues/Hotspot): 89%
-  - IPv4 Subnetting & CIDR Calculation : 75%
+  - IPv4 Subnetting &amp; CIDR Calculation : 75%
   - Cisco Packet Tracer Simulation     : 66%
-  - Wireshark & Other Tools            : 30%
+  - Wireshark &amp; Other Tools            : 30%
 `,
     cabling: () => `
 <div style="color:var(--cyan)">[RJ-45 COLOR STANDARDS CHEAT SHEET]</div>
@@ -551,12 +555,30 @@ function initTerminal() {
   5. White-Blue     6. Orange        7. White-Brown   8. Brown
 `,
     projects: () => `
-<div style="color:var(--cyan)">[PRACTICAL LAB & SYSTEM PROJECTS]</div>
-  1. Arch Linux 2.5-Yr Rig (ASUS P1411CJP Pure & Custom Bash Automation)
-  2. Mikrotik Hotspot & Bandwidth QoS Manager (RouterOS 89%)
-  3. Bare-Metal PC Assembly & Stress Test Lab (Hardware 100%)
-  4. UEFI BIOS Tuning & Multi-Boot Partitioning (Systems 100%)
+<div style="color:var(--cyan)">[PRACTICAL LAB &amp; SYSTEM PROJECTS]</div>
+  1. Arch Linux 2.5-Yr Rig (ASUS P1411CJP Pure &amp; Custom Bash Automation)
+  2. Mikrotik Hotspot &amp; Bandwidth QoS Manager (RouterOS 89%)
+  3. Bare-Metal PC Assembly &amp; Stress Test Lab (Hardware 100%)
+  4. UEFI BIOS Tuning &amp; Multi-Boot Partitioning (Systems 100%)
+  5. Native Devuan Linux 5 on Begonia (Zero VM/PRoot/VNC/RDP) &amp; Poco F1 Mainline Kernel Bringup
 `,
+    devuan: () => `
+<pre style="color:var(--green); font-family:monospace; margin:0; line-height:1.3;">
+[  0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd034]
+[  0.000000] Linux version 5.x.x-begonia-native (pul@arch-kartika) (gcc 12.2.0)
+[  0.000000] Machine model: Xiaomi Redmi Note 8 Pro (begonia - MT6785 / Helio G90T)
+[  0.000000] Memory: 6012MB available (64MB reserved for framebuffer)
+[  1.214081] mtk-fb: Initializing native DRM/KMS framebuffer 1080x2340 32bpp
+[  1.849102] /dev/mmcblk0p65: Devuan 5 Daedalus rootfs mounted read-write
+[  2.102380] init[1]: Devuan GNU/Linux 5 (daedalus) native init sequence starting
+[  2.418900] [ OK ] Started Native TTY Console on /dev/tty1 (Zero PRoot / Zero VM)
+[  2.890112] [ OK ] Reached Target: PURE BARE-METAL MOBILE LINUX (begonia)
+[  3.120541] poco-f1: Beryllium SDM845 kernel bringup target: Linux Mainline / Android 7.1
+pul@begonia-daedalus:~$ whoami
+pul // BARE-METAL LINUX CONFIRMED (Zero PRoot / Zero VM / Zero VNC / Zero RDP)
+</pre>
+`,
+    mainline: () => commands.devuan(),
     fastboot: () => `
 <div style="color:var(--amber)">[ANDROID FASTBOOT / EDL DIAGNOSTIC]</div>
   &gt; fastboot devices
@@ -595,28 +617,46 @@ function initTerminal() {
   Storage  : 256GB NVMe SSD
   GPU      : NVIDIA GeForce MX330 (Dead)
   OS       : Arch Linux (2.5 Continuous Years With Zero Distro-Hopping!)
+
+<span style="color:var(--cyan)">▸ FUTURE FLAGSHIP MOBILE</span>
+  Model    : Samsung Galaxy S25 Plus
+  SoC      : Qualcomm Snapdragon 8 Elite (3nm)
+  RAM      : 12GB LPDDR5X
+  Storage  : 256GB / 512GB UFS 4.0
+  OS       : One UI (Android 15) • Samsung DeX Integration
+
+<span style="color:#3ddc84">▸ ARM64 BARE-METAL &amp; KERNEL LAB</span>
+  Device 1 : Redmi Note 8 Pro (begonia / MediaTek Helio G90T)
+  OS 1     : Devuan Linux 5 (Daedalus) NATIVE (Zero VM / No PRoot / Direct TTY)
+  Device 2 : Xiaomi Poco F1 (beryllium / Snapdragon 845)
+  Target 2 : Android 7.1 / Linux Mainline Kernel Bringup
 `,
     hobbies: () => `
-<div style="color:var(--cyan)">[ADVANCED HOBBIES & HARDWARE ENGINEERING]</div>
+<div style="color:var(--cyan)">[ADVANCED HOBBIES &amp; HARDWARE ENGINEERING]</div>
 
-<span style="color:#3ddc84">▸ ANDROID SYSTEM MODDING (Redmi Note 8 - Qualcomm Snapdragon)</span>
-  - Bootloader Unlocking & Dynamic Partition Architecture
-  - Custom ROMs: crDroid, LineageOS, PixelOS
-  - Root Frameworks: Magisk & KernelSU (Low-level file system hooks)
-  - Custom Kernel Tuning & SELinux Policy Management
+<span style="color:#3ddc84">▸ BARE-METAL ARM64 LINUX &amp; KERNEL BRINGUP</span>
+  - Managed to boot Devuan Linux 5 (Daedalus) natively on Redmi Note 8 Pro (begonia / Helio G90T)
+  - Zero VM, Zero PRoot, Zero VNC, Zero RDP — Direct framebuffer TTY &amp; native rootfs!
+  - Soon bringing up Xiaomi Poco F1 (beryllium / SDM845) kernel to Android 7.1 / Linux Mainline!
+  - Secondary testbed: Redmi Note 8 (Qualcomm Snapdragon)
+  - Bootloader Unlocking, Custom ROMs: crDroid, LineageOS, PixelOS
+  - Low-level root frameworks: Magisk &amp; KernelSU file system hooks
+  - Custom kernel tuning, SELinux policies, Fastboot &amp; Qualcomm EDL 9008 mode
 
-<span style="color:var(--cyan)">▸ MOBILE ECOSYSTEM (Samsung Galaxy A54 5G)</span>
-  - Daily Driver Workflow Integration & Resource Monitoring
-  - Cross-Platform Synchronization with Linux & Windows Workstations
-  - One UI Performance Tuning & Background Process Optimization
+<span style="color:var(--cyan)">▸ MOBILE ECOSYSTEM &amp; DAILY DRIVER</span>
+  - Current Daily Ecosystem: Samsung Galaxy A54 5G
+  - Future Flagship Target: Samsung Galaxy S25 Plus (Snapdragon 8 Elite)
+  - Daily Driver Workflow Integration &amp; Resource Monitoring
+  - Cross-Platform Synchronization with Linux &amp; Windows Workstations via Samsung DeX
+  - One UI Performance Tuning &amp; Background Process Optimization
 
 <span style="color:var(--amber)">▸ MECHANICAL RESTORATION (Suzuki Shogun FD110 "Kebo")</span>
   - 4-Stroke Mechanical First-Principles Outside the Digital World
-  - Mikuni Carburetor Jetting, Tuning & Air-Fuel Ratio Adjustment
-  - Suspension Replacement & Frame Alignment
-  - 12V Electrical Harness Diagnostics & Ignition Troubleshooting
+  - Mikuni Carburetor Jetting, Tuning &amp; Air-Fuel Ratio Adjustment
+  - Suspension Replacement &amp; Frame Alignment
+  - 12V Electrical Harness Diagnostics &amp; Ignition Troubleshooting
 
-<span style="color:#ffd700">▸ 9V BATTERY GADGET LABS & DOWNTIME ROUTINE</span>
+<span style="color:#ffd700">▸ 9V BATTERY GADGET LABS &amp; DOWNTIME ROUTINE</span>
   - "When I’m bored, I like to mess around with a 9V battery and some small electronic gadgets until I get tired of it, or I watch YouTube until I fall asleep."
   - Low-voltage DC probing, component testing, and late-night hardware/tech deep dives
 `,
